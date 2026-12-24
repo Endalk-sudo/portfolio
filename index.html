@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Endalkachew Yaregal — Software Engineering Student</title>
-<meta name="description" content="Endalkachew Yaregal — software engineering student and full-stack builder: BullMQ/Redis, Gemini AI, payment webhooks, fast APIs. Open to 2027 internship.">
+<title>Endalkachew Yaregal — Systems Architect &amp; Software Engineering Student</title>
+<meta name="description" content="Endalkachew Yaregal — Systems Architect & Project Lead at Vertex Tech and fourth-year software engineering student at Woldia University. I build offline-first clinic software and web apps for small teams. Open to a 2027 internship.">
 <meta name="author" content="Endalkachew Yaregal">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://portfolio.endalkachewyaregal747.workers.dev/">
@@ -13,19 +13,19 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portfolio.endalkachewyaregal747.workers.dev/">
 <meta property="og:site_name" content="Endalkachew Yaregal Portfolio">
-<meta property="og:title" content="Endalkachew Yaregal — Software Engineering Student">
-<meta property="og:description" content="Software engineering student building full-stack systems with BullMQ/Redis, Gemini AI, payment webhooks, and fast APIs. Open to 2027 internship.">
+<meta property="og:title" content="Endalkachew Yaregal — Systems Architect &amp; Software Engineering Student">
+<meta property="og:description" content="Systems Architect & Project Lead at Vertex Tech and fourth-year software engineering student at Woldia University. Building offline-first clinic software and web apps for small teams.">
 <meta property="og:image" content="https://portfolio.endalkachewyaregal747.workers.dev/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Endalkachew Yaregal — Software Engineering Portfolio">
+<meta property="og:image:alt" content="Endalkachew Yaregal — Systems Architect & Software Engineering Portfolio">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://portfolio.endalkachewyaregal747.workers.dev/">
 <meta name="twitter:image" content="https://portfolio.endalkachewyaregal747.workers.dev/og.png">
-<meta name="twitter:title" content="Endalkachew Yaregal — Software Engineering Student">
-<meta name="twitter:description" content="Software engineering student building full-stack systems with BullMQ/Redis, Gemini AI, payment webhooks, and fast APIs.">
+<meta name="twitter:title" content="Endalkachew Yaregal — Systems Architect &amp; Software Engineering Student">
+<meta name="twitter:description" content="Building offline-first clinic software and web apps for small teams. Fourth-year software engineering student at Woldia University.">
 
 <!-- Theme & Manifest -->
 <meta name="theme-color" content="#0a0c0a">
@@ -37,7 +37,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
 
 <!-- Structured Data -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Endalkachew Yaregal","jobTitle":"Software Engineering Student","url":"https://portfolio.endalkachewyaregal747.workers.dev/","image":"https://portfolio.endalkachewyaregal747.workers.dev/assets/me-pixel.webp","email":"mailto:endalkachewyaregal747@gmail.com","sameAs":["https://github.com/Endalk-sudo","https://www.linkedin.com/in/endalkachew-yaregal-swe"],"affiliation":{"@type":"CollegeOrUniversity","name":"Woldia University"},"knowsAbout":["TypeScript","JavaScript","Python","SQL","Node.js","Express","REST APIs","WebSockets","BullMQ","Redis","PostgreSQL","Prisma ORM","Supabase","Firestore","React","Next.js","Docker","Gemini AI","Stripe","Full-Stack Architecture"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Endalkachew Yaregal","jobTitle":"Systems Architect & Software Engineering Student","url":"https://portfolio.endalkachewyaregal747.workers.dev/","image":"https://portfolio.endalkachewyaregal747.workers.dev/assets/me-pixel.webp","email":"mailto:endalkachewyaregal747@gmail.com","sameAs":["https://github.com/Endalk-sudo","https://www.linkedin.com/in/endalkachew-yaregal-swe"],"worksFor":{"@type":"Organization","name":"Vertex Tech"},"affiliation":{"@type":"CollegeOrUniversity","name":"Woldia University"},"award":"Certificate of Appreciation — Digital Clinic Management System, Dr. Nebiat Arage Specialty Clinic (2026)","knowsAbout":["TypeScript","JavaScript","Python","SQL","Dart","Node.js","Express","REST APIs","WebSockets","SSE","BullMQ","Redis","PostgreSQL","PostGIS","Prisma ORM","Drizzle ORM","Supabase","Firestore","SQLite","React","Next.js","TanStack Start","React Native","Expo","Flutter","Docker","Docker Compose","Nginx","Caddy","Gemini AI","Addis Scribe","Ollama","Stripe","TeleBirr","CBE","Offline-First Architecture","Full-Stack Architecture"]}</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -490,10 +490,16 @@ body {
   padding: 2px 8px;
   flex-shrink: 0;
 }
-.proj-status.live {
+.proj-status.live,
+.proj-status.production {
   color: var(--green);
   background: var(--green-dim);
   border: 1px solid var(--green-brd);
+}
+.proj-status.archived {
+  color: var(--faint);
+  background: transparent;
+  border: 1px solid var(--border-strong);
 }
 .proj-status.stable {
   color: var(--blue);
@@ -532,6 +538,17 @@ body {
   border: 1px solid var(--border);
   padding: 2px 7px;
 }
+
+.proj-note {
+  font-family: var(--pixel);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1px;
+  color: var(--faint);
+  margin: -6px 0 12px;
+  overflow-wrap: break-word;
+}
+.detail-card .proj-note { margin: -2px 0 12px; }
 
 .proj-links {
   display: flex;
@@ -663,6 +680,8 @@ kbd {
   cursor: pointer;
 }
 .help-cmd:hover { color: var(--ink-bright); }
+.help-cmd-static { cursor: default; }
+.help-cmd-static:hover { color: var(--accent); }
 .help-desc { color: var(--muted); font-size: 14px; line-height: 1.5; overflow-wrap: break-word; }
 
 .help-tip {
@@ -701,7 +720,7 @@ kbd {
   max-width: 760px;
   margin: 4px 0;
 }
-.about-card .cmd-sub { margin-bottom: 0; }
+.about-card .cmd-sub { margin-bottom: 10px; }
 
 .about-portrait {
   width: 180px;
@@ -1053,10 +1072,10 @@ kbd {
          The script clears this on init and renders the interactive version. -->
     <div id="term-history">
       <section class="hero">
-        <div class="hero-eyebrow">// ADDIS ABABA · ETHIOPIA</div>
+        <div class="hero-eyebrow">// ADDIS ABABA, ETHIOPIA</div>
         <h1 class="hero-name">Endalkachew Yaregal</h1>
-        <div class="hero-role">software engineering student · Woldia University</div>
-        <p class="hero-tagline">I design and ship full-stack systems: BullMQ/Redis workers, Gemini AI pipelines, payment webhooks, and APIs built to stay fast under load.</p>
+        <div class="hero-role">Systems Architect &amp; Software Engineering Student · Woldia University</div>
+        <p class="hero-tagline">I build offline-first software for clinics and small teams — tools that keep working when the power flickers and the internet drops.</p>
         <div class="hero-status">
           <span class="status-dot"></span>
           <span>Open to a 4-month internship · Feb 2027</span>
@@ -1070,17 +1089,142 @@ kbd {
       <div class="project-grid">
         <article class="proj-card">
           <div class="proj-head">
+            <h3 class="proj-name">Ethiopian Clinic Management System<span class="proj-year">2026</span></h3>
+            <span class="proj-status production">production</span>
+          </div>
+          <p class="proj-outcome">Replaces paper files and spreadsheets for a real specialty clinic — registration, nursing, doctor notes, lab, imaging, billing, beds and reports that keep working when power or internet drops.</p>
+          <div class="proj-stack">
+            <span class="stack-tag">TypeScript</span><span class="stack-tag">React 19</span><span class="stack-tag">TanStack Start</span><span class="stack-tag">PostgreSQL 17</span><span class="stack-tag">Drizzle ORM</span><span class="stack-tag">Better Auth</span>
+          </div>
+          <p class="proj-note">Deployed at Dr. Nebiat Arage Specialty Clinic, Weldiya · Private production system</p>
+          <div class="proj-links">
+            <button class="proj-link details" data-cmd="open clinic-emr">Details</button>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
             <h3 class="proj-name">FeedWise<span class="proj-year">2025</span></h3>
             <span class="proj-status live">live</span>
           </div>
           <p class="proj-outcome">Turns QR-coded customer feedback into prioritized, AI-analyzed insights businesses can act on immediately.</p>
           <div class="proj-stack">
-            <span class="stack-tag">TypeScript</span><span class="stack-tag">React</span><span class="stack-tag">Node.js</span><span class="stack-tag">Express</span><span class="stack-tag">PostgreSQL</span><span class="stack-tag">Prisma</span>
+            <span class="stack-tag">TypeScript</span><span class="stack-tag">React 19</span><span class="stack-tag">Vite</span><span class="stack-tag">TanStack Router</span><span class="stack-tag">Node.js</span><span class="stack-tag">Express 5</span>
           </div>
+          <p class="proj-note">Open source · MIT · live demo</p>
           <div class="proj-links">
             <a class="proj-link live" href="https://feedwise-nine.vercel.app/" target="_blank" rel="noopener noreferrer">● Live Demo ↗</a>
             <a class="proj-link repo" href="https://github.com/Endalk-sudo/Feedwise" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             <button class="proj-link details" data-cmd="open feedwise">Details</button>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <h3 class="proj-name">Woldia Smart Waste Management<span class="proj-year">2026</span></h3>
+            <span class="proj-status stable">stable</span>
+          </div>
+          <p class="proj-outcome">Runs a city waste service from household signup and GPS-verified collection to Kebele cash desks, payroll and admin analytics — all on a single self-hosted VPS.</p>
+          <div class="proj-stack">
+            <span class="stack-tag">TypeScript</span><span class="stack-tag">React 19</span><span class="stack-tag">Vite 6</span><span class="stack-tag">TanStack Router</span><span class="stack-tag">Tailwind CSS v4</span><span class="stack-tag">DaisyUI</span>
+          </div>
+          <p class="proj-note">Private municipal system · 4 role-based portals</p>
+          <div class="proj-links">
+            <button class="proj-link details" data-cmd="open smart-waste">Details</button>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <h3 class="proj-name">KeyForge<span class="proj-year">2026</span></h3>
+            <span class="proj-status live">live</span>
+          </div>
+          <p class="proj-outcome">Lets software vendors issue hardware-bound licenses, enforce seats atomically and verify licenses offline without a JWT library.</p>
+          <div class="proj-stack">
+            <span class="stack-tag">TypeScript</span><span class="stack-tag">Next.js 16</span><span class="stack-tag">Node.js</span><span class="stack-tag">PostgreSQL</span><span class="stack-tag">Prisma</span><span class="stack-tag">Tailwind CSS</span>
+          </div>
+          <p class="proj-note">Private repo · live admin demo</p>
+          <div class="proj-links">
+            <a class="proj-link live" href="https://key-forge-zeta.vercel.app/" target="_blank" rel="noopener noreferrer">● Live Demo ↗</a>
+            <button class="proj-link details" data-cmd="open keyforge">Details</button>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <h3 class="proj-name">ArifCap<span class="proj-year">2026</span></h3>
+            <span class="proj-status beta">beta</span>
+          </div>
+          <p class="proj-outcome">Turns a raw clip into accurate, styled Amharic captions with word-by-word highlights and platform-safe 9:16 framing in minutes.</p>
+          <div class="proj-stack">
+            <span class="stack-tag">Next.js</span><span class="stack-tag">React</span><span class="stack-tag">TypeScript</span><span class="stack-tag">Addis Scribe</span><span class="stack-tag">Gemini</span><span class="stack-tag">Wavesurfer.js</span>
+          </div>
+          <p class="proj-note">Private repo · active development</p>
+          <div class="proj-links">
+            <button class="proj-link details" data-cmd="open arifcap">Details</button>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <h3 class="proj-name">Moneyline<span class="proj-year">2026</span></h3>
+            <span class="proj-status stable">stable</span>
+          </div>
+          <p class="proj-outcome">Makes logging an expense faster than any form-based finance app while giving one honest number, SAFE TODAY, for daily spending.</p>
+          <div class="proj-stack">
+            <span class="stack-tag">Flutter</span><span class="stack-tag">Dart</span><span class="stack-tag">Offline-first</span><span class="stack-tag">Local storage</span><span class="stack-tag">Android</span><span class="stack-tag">iOS</span>
+          </div>
+          <p class="proj-note">Private repo · offline-first app</p>
+          <div class="proj-links">
+            <button class="proj-link details" data-cmd="open moneyline">Details</button>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <h3 class="proj-name">A-kiyon FCMS<span class="proj-year">2026</span></h3>
+            <span class="proj-status live">live</span>
+          </div>
+          <p class="proj-outcome">Lets gym owners track memberships, renewals and multi-currency revenue with a localized Ethiopian calendar.</p>
+          <div class="proj-stack">
+            <span class="stack-tag">TypeScript</span><span class="stack-tag">Next.js 16</span><span class="stack-tag">Firestore</span><span class="stack-tag">Firebase Auth</span><span class="stack-tag">Firebase Storage</span><span class="stack-tag">Zustand</span>
+          </div>
+          <p class="proj-note">Open source · live demo</p>
+          <div class="proj-links">
+            <a class="proj-link live" href="https://a-kiyon.vercel.app" target="_blank" rel="noopener noreferrer">● Live Demo ↗</a>
+            <a class="proj-link repo" href="https://github.com/Endalk-sudo/a-kiyon" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <button class="proj-link details" data-cmd="open a-kiyon">Details</button>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <h3 class="proj-name">LexiLearn AI<span class="proj-year">2026</span></h3>
+            <span class="proj-status stable">stable</span>
+          </div>
+          <p class="proj-outcome">Helps learners retain CEFR A1–B2 vocabulary long term without accounts, cloud telemetry or internet dependence.</p>
+          <div class="proj-stack">
+            <span class="stack-tag">TypeScript</span><span class="stack-tag">Next.js 16</span><span class="stack-tag">React 19</span><span class="stack-tag">SQLite</span><span class="stack-tag">Drizzle ORM</span><span class="stack-tag">Zustand</span>
+          </div>
+          <p class="proj-note">Open source · 100% local &amp; offline</p>
+          <div class="proj-links">
+            <a class="proj-link repo" href="https://github.com/Endalk-sudo/lexilearn" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <button class="proj-link details" data-cmd="open lexilearn">Details</button>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <h3 class="proj-name">Fly Star FCMS<span class="proj-year">2026</span></h3>
+            <span class="proj-status stable">stable</span>
+          </div>
+          <p class="proj-outcome">Gives a gym a private on-device management system whose SQLite ledger detects manual database edits and verifies every backup before restore.</p>
+          <div class="proj-stack">
+            <span class="stack-tag">TypeScript</span><span class="stack-tag">React Native</span><span class="stack-tag">Expo SDK 57</span><span class="stack-tag">Expo Router</span><span class="stack-tag">SQLite</span><span class="stack-tag">Hash-chained ledger</span>
+          </div>
+          <p class="proj-note">Private repo · offline-first mobile app</p>
+          <div class="proj-links">
+            <button class="proj-link details" data-cmd="open fly-star-fcms">Details</button>
           </div>
         </article>
 
@@ -1091,8 +1235,9 @@ kbd {
           </div>
           <p class="proj-outcome">Encrypted message and file packages scheduled for automated future delivery via background job queues and S3 storage.</p>
           <div class="proj-stack">
-            <span class="stack-tag">TypeScript</span><span class="stack-tag">React</span><span class="stack-tag">Node.js</span><span class="stack-tag">Express</span><span class="stack-tag">PostgreSQL</span><span class="stack-tag">Redis</span>
+            <span class="stack-tag">TypeScript</span><span class="stack-tag">React 19</span><span class="stack-tag">Vite</span><span class="stack-tag">TanStack Query</span><span class="stack-tag">Zustand</span><span class="stack-tag">Node.js</span>
           </div>
+          <p class="proj-note">Open source</p>
           <div class="proj-links">
             <a class="proj-link repo" href="https://github.com/Endalk-sudo/full-time-capsule" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             <button class="proj-link details" data-cmd="open full-time-capsule">Details</button>
@@ -1101,36 +1246,35 @@ kbd {
 
         <article class="proj-card">
           <div class="proj-head">
-            <h3 class="proj-name">A-kiyon FCMS<span class="proj-year">2026</span></h3>
-            <span class="proj-status live">live</span>
+            <h3 class="proj-name">Amharic Auto-Caption Generator<span class="proj-year">2026</span></h3>
+            <span class="proj-status stable">stable</span>
           </div>
-          <p class="proj-outcome">Lets gym owners track memberships, renewals, and multi-currency revenue with a localized Ethiopian calendar.</p>
+          <p class="proj-outcome">Lets Amharic creators generate accurate bilingual subtitles from audio in Telegram, with free trials and premium upgrades via CBE payment verification.</p>
           <div class="proj-stack">
-            <span class="stack-tag">TypeScript</span><span class="stack-tag">Next.js</span><span class="stack-tag">Firestore</span><span class="stack-tag">Firebase Auth</span><span class="stack-tag">Zustand</span><span class="stack-tag">Tailwind CSS</span>
+            <span class="stack-tag">Python 3.12</span><span class="stack-tag">aiogram v3</span><span class="stack-tag">Gemini 3.5 Flash</span><span class="stack-tag">Supabase/PostgreSQL</span><span class="stack-tag">Pydantic</span><span class="stack-tag">httpx</span>
           </div>
+          <p class="proj-note">Private repo · Telegram bot</p>
           <div class="proj-links">
-            <a class="proj-link live" href="https://a-kiyon.vercel.app" target="_blank" rel="noopener noreferrer">● Live Demo ↗</a>
-            <a class="proj-link repo" href="https://github.com/Endalk-sudo/a-kiyon" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <button class="proj-link details" data-cmd="open a-kiyon">Details</button>
+            <button class="proj-link details" data-cmd="open sub-gen-tg">Details</button>
           </div>
         </article>
 
         <article class="proj-card">
           <div class="proj-head">
-            <h3 class="proj-name">LexiLearn<span class="proj-year">2026</span></h3>
-            <span class="proj-status stable">stable</span>
+            <h3 class="proj-name">UniExam Hub<span class="proj-year">2025</span></h3>
+            <span class="proj-status live">live</span>
           </div>
-          <p class="proj-outcome">Helps students retain TOEFL/IELTS vocabulary long term — 100% offline, private, and fast.</p>
+          <p class="proj-outcome">Students access past exam papers with instant feedback, detailed explanations and personalized AI tutoring — turning static PDFs into interactive learning experiences.</p>
           <div class="proj-stack">
-            <span class="stack-tag">TypeScript</span><span class="stack-tag">Next.js</span><span class="stack-tag">React</span><span class="stack-tag">SQLite</span><span class="stack-tag">Prisma</span><span class="stack-tag">Tailwind CSS</span>
+            <span class="stack-tag">TypeScript</span><span class="stack-tag">React</span><span class="stack-tag">React Router</span><span class="stack-tag">TanStack Query</span><span class="stack-tag">Zustand</span><span class="stack-tag">PostgreSQL</span>
           </div>
+          <p class="proj-note">Contributor · collaborative project · live demo</p>
           <div class="proj-links">
-            <a class="proj-link repo" href="https://github.com/Endalk-sudo/lexilearn" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <button class="proj-link details" data-cmd="open lexilearn">Details</button>
+            <a class="proj-link live" href="https://atirara.vercel.app/" target="_blank" rel="noopener noreferrer">● Live Demo ↗</a>
+            <button class="proj-link details" data-cmd="open uniexam-hub">Details</button>
           </div>
         </article>
       </div>
-
       <noscript>
         <p class="noscript-notice">JavaScript is off — showing a static preview. Enable it for the interactive terminal (help, open &lt;slug&gt;, and more).</p>
       </noscript>
@@ -1164,7 +1308,7 @@ kbd {
 ============================================================ */
 const CFG = (window.SITE && window.SITE.profile) || {
   name: 'Endalkachew Yaregal',
-  role: 'software engineering student',
+  role: 'Systems Architect & Software Engineering Student',
   email: 'endalkachewyaregal747@gmail.com',
   github: 'https://github.com/Endalk-sudo',
   githubLabel: 'github.com/Endalk-sudo',
@@ -1173,10 +1317,13 @@ const CFG = (window.SITE && window.SITE.profile) || {
   cv: './Endalkachew_Yaregal_CV.pdf',
   cvLabel: 'Endalkachew_Yaregal_CV.pdf',
   location: 'Addis Ababa, Ethiopia',
-  tagline: 'I build production full-stack systems — background queues (BullMQ + Redis), AI integrations (Gemini), payment webhooks, and performant APIs.',
-  availability: 'Open to a 4-month software engineering internship starting February 2027 (onsite or hybrid)',
+  tagline: 'I build offline-first software for clinics and small teams — tools that keep working when the power flickers and the internet drops.',
+  availability: 'Open to a 4-month software engineering internship starting February 2027 (onsite or hybrid) · also open to building software for clinics and small teams',
   availabilityShort: 'Open to a 4-month internship · Feb 2027',
-  education: { school: 'Woldia University', degree: 'BSc Software Engineering', period: 'in progress' },
+  about: [],
+  experience: null,
+  award: null,
+  education: { school: 'Woldia University', degree: 'BSc Software Engineering', period: 'fourth year · in progress' },
   skills: {}
 };
 const PROJECTS = (window.SITE && window.SITE.projects) || [];
@@ -1227,7 +1374,7 @@ function safeUrl(value) {
 
 /* Status is used as a CSS class — only allow known values. */
 function statusClass(status) {
-  return ['live', 'stable', 'beta'].includes(status) ? status : 'stable';
+  return ['live', 'stable', 'beta', 'production', 'archived'].includes(status) ? status : 'stable';
 }
 
 function scrollToBottom() {
@@ -1270,6 +1417,7 @@ function renderProjectCard(p) {
       </div>
       <p class="proj-outcome">${esc(p.outcome || p.blurb)}</p>
       <div class="proj-stack">${tags}</div>
+      ${p.note ? `<p class="proj-note">${esc(p.note)}</p>` : ''}
       <div class="proj-links">${actions.join('')}</div>
     </article>
   `;
@@ -1297,7 +1445,7 @@ function printWelcome() {
 
   const html = `
     <section class="hero">
-      <div class="hero-eyebrow">// ADDIS ABABA · ETHIOPIA</div>
+      <div class="hero-eyebrow">// ${esc((CFG.location || 'Ethiopia').toUpperCase())}</div>
       <h1 class="hero-name">${esc(CFG.name)}</h1>
       <div class="hero-role">${esc(CFG.role)} · ${esc(CFG.education.school)}</div>
       <p class="hero-tagline">${esc(CFG.tagline)}</p>
@@ -1329,21 +1477,24 @@ function printWelcome() {
 ============================================================ */
 function cmdHelp() {
   const items = [
-    ['about',    'Background, education, and availability'],
-    ['projects', 'All featured projects (alias: ls)'],
-    ['stack',    'Core technical stack (alias: skills)'],
-    ['contact',  'Email, GitHub, LinkedIn, resume'],
-    ['cv',       'Open my CV in a new tab'],
-    ['clear',    'Clear the screen'],
+    ['about',      'Background, experience, education, award and availability', true],
+    ['projects',   'All featured projects (alias: ls)', true],
+    ['open <slug>', 'View full details for a project (e.g. open clinic-emr)', false],
+    ['stack',      'Core technical stack (alias: skills)', true],
+    ['contact',    'Email, GitHub, LinkedIn, resume', true],
+    ['cv',         'Open my CV in a new tab', true],
+    ['clear',      'Clear the screen', true],
   ];
   return `
     <div class="help-grid">
-      ${items.map(([cmd, desc]) => `
-        <button class="help-cmd" data-cmd="${cmd}">${cmd}</button>
+      ${items.map(([cmd, desc, isCmd]) => `
+        ${isCmd
+          ? `<button class="help-cmd" data-cmd="${cmd}">${cmd}</button>`
+          : `<span class="help-cmd help-cmd-static">${cmd}</span>`}
         <span class="help-desc">${desc}</span>
       `).join('')}
     </div>
-    <p class="help-tip">Tip: <code>open &lt;slug&gt;</code> shows full project details (e.g. <code>open feedwise</code>).</p>
+    <p class="help-tip">Tip: Tab completes commands and project slugs; ↑↓ recalls history.</p>
   `;
 }
 
@@ -1351,24 +1502,30 @@ function cmdAbout() {
   const portrait = CFG.portrait
     ? `<img class="about-portrait" src="${esc(safeUrl(CFG.portrait))}" alt="${esc(CFG.portraitAlt || 'Pixel-art portrait')}" width="360" height="360">`
     : '';
+  const paras = (CFG.about || []).map(t => `<p class="cmd-sub">${esc(t)}</p>`).join('');
+  const info = [];
+  if (CFG.experience) {
+    info.push(`<p><span class="info-label">Experience</span>${esc(CFG.experience.role)} at ${esc(CFG.experience.company)} (${esc(CFG.experience.period)})</p>`);
+  }
+  if (CFG.education) {
+    info.push(`<p><span class="info-label">Education</span>${esc(CFG.education.school)} — ${esc(CFG.education.degree)} (${esc(CFG.education.period)})</p>`);
+  }
+  if (CFG.award) {
+    info.push(`<p><span class="info-label">Award</span>${esc(CFG.award.title)} — ${esc(CFG.award.issuer)} (${esc(CFG.award.year)})</p>`);
+  }
+  info.push(`<p><span class="info-label">Location</span>${esc(CFG.location)}</p>`);
+  info.push(`<p><span class="info-label">Status</span><span style="color:var(--green)">${esc(CFG.availability)}</span></p>`);
   return `
     <p class="cmd-lead">
-      I am a <strong>${esc(CFG.role)}</strong> at
-      <strong>${esc(CFG.education.school)}</strong>
-      (${esc(CFG.education.degree)}), based in <strong>${esc(CFG.location)}</strong>.
+      I am a <strong>${esc(CFG.education.degree)} student</strong> at
+      <strong>${esc(CFG.education.school)}</strong>${CFG.experience ? ` and the <strong>${esc(CFG.experience.role)}</strong> at <strong>${esc(CFG.experience.company)}</strong>` : ''}, based in <strong>${esc(CFG.location)}</strong>.
     </p>
     <div class="about-card">
       ${portrait}
       <div class="about-copy">
-        <p class="cmd-sub">
-          I focus on backend-leaning full-stack architecture: multi-tenant SaaS platforms,
-          payment and email pipelines, background worker queues with BullMQ and Redis,
-          and reliable relational databases.
-        </p>
+        ${paras}
         <div class="info-panel">
-          <p><span class="info-label">Education</span>${esc(CFG.education.school)} — ${esc(CFG.education.degree)} (${esc(CFG.education.period)})</p>
-          <p><span class="info-label">Location</span>${esc(CFG.location)}</p>
-          <p><span class="info-label">Status</span><span style="color:var(--green)">${esc(CFG.availability)}</span></p>
+          ${info.join('')}
         </div>
       </div>
     </div>
@@ -1403,6 +1560,7 @@ function cmdOpen(slug) {
         <span class="proj-status ${st}">${esc(st)}</span>
       </div>
       <p class="detail-outcome">${esc(p.outcome || p.blurb)}</p>
+      ${p.note ? `<p class="proj-note">${esc(p.note)}</p>` : ''}
       <p class="detail-desc">${esc(p.desc || '')}</p>
       ${highlights ? `<h4 class="detail-h4">Highlights</h4><ul class="detail-highlights">${highlights}</ul>` : ''}
       <div class="proj-stack">${tags}</div>
@@ -1420,6 +1578,7 @@ function cmdStack() {
     { key: 'Frontend',     val: s.frontend },
     { key: 'Cloud & Ops',  val: s.cloud_ops },
     { key: 'Integrations', val: s.integrations },
+    { key: 'Specialties',  val: s.specialties },
   ].filter(r => r.val);
 
   if (!rows.length) {

@@ -83,7 +83,7 @@ profile or project copy, update the matching static seed there too.
 window.SITE = {
   profile: {
     name: 'Endalkachew Yaregal',
-    role: 'software engineering student',
+    role: 'Systems Architect & Software Engineering Student',
     email: 'endalkachewyaregal747@gmail.com',
     github: 'https://github.com/Endalk-sudo',
     linkedin: 'https://www.linkedin.com/in/endalkachew-yaregal-swe',
@@ -91,21 +91,36 @@ window.SITE = {
     portrait: './assets/me-pixel.webp',      // shown in the `about` command
     portraitAlt: 'Pixel-art portrait of Endalkachew Yaregal',
     location: 'Addis Ababa, Ethiopia',
-    tagline: 'I design and ship full-stack systems: BullMQ/Redis workers, Gemini AI pipelines, payment webhooks, and APIs built to stay fast under load.',
-    availability: 'Open to a 4-month software engineering internship starting February 2027 (onsite or hybrid)',
+    tagline: 'I build offline-first software for clinics and small teams — tools that keep working when the power flickers and the internet drops.',
+    availability: 'Open to a 4-month software engineering internship starting February 2027 (onsite or hybrid) · also open to building software for clinics and small teams',
     availabilityShort: 'Open to a 4-month internship · Feb 2027',
+    experience: {
+      role: 'Systems Architect & Project Lead',
+      company: 'Vertex Tech',
+      period: 'current',
+    },
     education: {
       school: 'Woldia University',
       degree: 'BSc Software Engineering',
-      period: 'in progress',
+      period: 'fourth year · in progress',
     },
+    award: {
+      title: 'Certificate of Appreciation — Digital Clinic Management System',
+      issuer: 'Dr. Nebiat Arage Specialty Clinic, Woldia · via Vertex Tech',
+      year: '2026',
+    },
+    about: [
+      'Most clinics do not need more software. They need tools that work when the power flickers, the internet drops, and the waiting room is full. That is what I build.',
+      // ... more paragraphs shown in the `about` command
+    ],
     skills: {
-      languages: 'TypeScript, JavaScript, Python, SQL',
-      backend: 'Node.js, Express, REST APIs, WebSockets, BullMQ, Redis, Background Workers',
-      database: 'PostgreSQL, Prisma ORM, Supabase, Firestore, SQLite',
-      frontend: 'React, Next.js, Vite, TanStack Query, Zustand, Tailwind CSS',
-      cloud_ops: 'Docker, Vercel, Render, Railway, Cloudflare, CI/CD',
-      integrations: 'Gemini AI, Stripe, TeleBirr, CBE, S3, Resend/SMTP',
+      languages: 'TypeScript, JavaScript, Python, SQL, Dart',
+      backend: 'Node.js, Express, REST APIs, WebSockets/SSE, BullMQ, Redis, background workers, Telegram Bots (aiogram), Better Auth, JWT, Zod',
+      database: 'PostgreSQL (+ PostGIS, pg_trgm), Prisma ORM, Drizzle ORM, Supabase, Firestore, SQLite, Redis',
+      frontend: 'React 19, Next.js 16, Vite, TanStack Start/Router/Query, Zustand, Tailwind CSS, shadcn/ui, React Native (Expo), Flutter, Capacitor, MapLibre GL',
+      cloud_ops: 'Docker, Docker Compose, Nginx, Caddy, Vercel, Render, Railway, Cloudflare Workers, GitHub Actions/CI',
+      integrations: 'Gemini AI, Addis Scribe STT, Ollama (local AI), Stripe, TeleBirr, CBE / verify.leul.et, S3 / Backblaze B2 / MinIO, Firebase Auth, Resend/SMTP',
+      specialties: "Offline-first & on-prem systems, Ethiopian localization (Amharic/Ge'ez, Ethiopian calendar, ETB, TeleBirr/CBE), multi-tenant SaaS, background jobs, AI pipelines",
     },
   },
   ...
@@ -116,23 +131,25 @@ window.SITE = {
 Add or edit project entries in `projects: [...]`:
 ```javascript
 {
-  slug: 'feedwise',
-  name: 'FeedWise',
-  year: '2025',
-  status: 'live', // 'live' | 'stable' | 'beta'
-  blurb: 'AI-powered SaaS for businesses to collect customer feedback via QR codes.',
-  outcome: 'Enables businesses to instantly collect and act on feedback using Gemini Flash AI.',
-  desc: 'Full-stack SaaS with QR-code feedback collection, real-time Gemini AI analysis...',
-  stack: ['TypeScript', 'React', 'Node.js', 'Express', 'PostgreSQL', 'BullMQ', 'Gemini AI'],
-  url: 'https://feedwise-nine.vercel.app/', // Live demo URL (leave '' if none)
-  repo: 'https://github.com/Endalk-sudo/Feedwise', // GitHub URL (leave '' if private)
+  slug: 'clinic-emr',
+  name: 'Ethiopian Clinic Management System',
+  year: '2026',
+  status: 'production', // 'production' | 'live' | 'stable' | 'beta' | 'archived'
+  blurb: 'Offline-first clinic management platform running 100% on a local clinic LAN.',
+  outcome: 'Replaces paper files and spreadsheets for a real specialty clinic...',
+  desc: 'Full description shown by `open <slug>`...',
+  stack: ['TypeScript', 'React 19', 'PostgreSQL 17', 'Drizzle ORM', 'Docker'],
+  url: '', // Live demo URL (leave '' if none)
+  repo: '', // GitHub URL (leave '' if private)
+  note: 'Deployed at Dr. Nebiat Arage Specialty Clinic, Weldiya · Private production system',
   highlights: [
-    'Monorepo with Zod schema contracts as single source of truth across client/server',
-    'BullMQ job queue for scheduled AI insight generation and email digests',
-    'Stripe SaaS billing integration with webhooks and customer portal',
+    'Earned a Certificate of Appreciation for leading the clinic deployment',
+    '100% on-premise LAN architecture with zero cloud dependencies',
   ],
 }
 ```
+
+`note` is optional metadata shown on cards and detail views — use it to mark private repos, contributor roles, awards, or deployment context. The current featured list includes 12 projects: ECMS, FeedWise, Woldia Smart Waste Management, KeyForge, ArifCap, Moneyline, A-kiyon FCMS, LexiLearn AI, Fly Star FCMS, Full Stack Time Capsule, Amharic Auto-Caption Generator, and UniExam Hub.
 
 ---
 
@@ -216,6 +233,15 @@ without cropping. To use a different portrait, replace that source file.
 ---
 
 ## 📝 Changelog
+
+### v1.6 — Real Profile Data, Clinic Flagship & Expanded Projects
+- Updated profile to match LinkedIn/GitHub/CV: Systems Architect & Project Lead at Vertex Tech, fourth-year SWE student at Woldia University, and the Certificate of Appreciation for the Digital Clinic Management System.
+- Rewrote tagline/about around offline-first clinic software for small teams; made the `about` command data-driven with experience, education, award and availability.
+- Updated the project list to 12 real projects from GitHub/LinkedIn with verified links, accurate stacks, private/contributor notes and live-demo statuses.
+- Fixed existing project inaccuracies: LexiLearn AI (Drizzle ORM, local Ollama, 2,569 CEFR words), A-kiyon (Firebase Storage + sharp), plus expanded FeedWise and Full Stack Time Capsule details.
+- Fixed hardcoded hero location to read from `config.js`; synced static crawler seed, SEO/OG/Twitter metadata, JSON-LD, web manifest and sitemap.
+- Added `production`/`archived` status support, project notes, and `open <slug>` help row; updated README configuration docs.
+- Refreshed the Open Graph social card (`og.png`) and one-page CV PDF with the updated role, Vertex Tech experience, clinic award and project list.
 
 ### v1.5 — Visuals, Crawlability & Terminal Polish
 - Added your full pixel-art portrait to `about`.
